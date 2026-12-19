@@ -4,7 +4,7 @@
 	<author>BD8NCF(bd8ncf@gmail.com)</author>
 	<creationDate>2026-12</creationDate>
 	<copyright>Copyright (C) 2026 Xiaolong Zhang</copyright>
-	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<license>MIT License; see LICENSE</license>
 	<version>1.0.0</version>
 	<description>Minimal Google Analytics 4 (GA4) plugin for Joomla 6. Injects the official gtag.js tracking snippet into the &lt;head&gt; of frontend HTML pages.</description>
 	<namespace path="src">Xlz\Plugin\System\SimpleGa4</namespace>

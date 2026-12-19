@@ -4,7 +4,7 @@ declare(strict_types=1);
 /**
  * Simple GA4 - minimal Google Analytics 4 system plugin for Joomla 6.
  *
- * @license    GNU General Public License version 2 or later; see LICENSE.txt
+ * @license    MIT License; see LICENSE
  */
 
 \defined('_JEXEC') or die;
